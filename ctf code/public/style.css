@@ -1,0 +1,156 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    /* Dark Blue/Black */
+    color: #e2e8f0;
+    /* Light Gray */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Landing Page Styles */
+.container {
+    max-width: 800px;
+    width: 100%;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Header with Glow Effect */
+h1 {
+    font-size: 3rem;
+    color: #4ade80;
+    /* Neon Green */
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(74, 222, 128, 0.5);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px rgba(74, 222, 128, 0.5);
+    }
+
+    to {
+        text-shadow: 0 0 20px rgba(74, 222, 128, 0.8), 0 0 30px rgba(74, 222, 128, 0.6);
+    }
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #94a3b8;
+}
+
+/* Meme Cards */
+.meme-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.meme-card {
+    background: #1e293b;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #334155;
+    position: relative;
+    overflow: hidden;
+}
+
+.meme-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.3);
+    border-color: #60a5fa;
+    /* Blue */
+}
+
+.meme-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fca5a5;
+    /* Light Red */
+    margin-bottom: 1rem;
+}
+
+.meme-desc {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+/* Buttons */
+.cta-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: transform 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+}
+
+/* 404 Page specifics */
+.error-page {
+    text-align: center;
+}
+
+.error-code {
+    font-size: 8rem;
+    font-weight: 900;
+    color: #ef4444;
+    /* Red */
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.error-meme {
+    margin: 2rem 0;
+    padding: 2rem;
+    background: #334155;
+    border-radius: 1rem;
+    position: relative;
+}
+
+.error-meme::before {
+    content: "🤬";
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+/* Admin specific */
+.flag-btn {
+    background: #fbbf24;
+    color: #1e293b;
+}
+
+.success-card {
+    border-color: #4ade80;
+    /* Green border */
+    box-shadow: 0 0 15px rgba(74, 222, 128, 0.3);
+}
+
+/* Utility */
+.hidden {
+    display: none;
+}

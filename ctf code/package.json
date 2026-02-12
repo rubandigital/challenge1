@@ -1,0 +1,12 @@
+{
+  "name": "ctf-tanglish-app",
+  "version": "1.0.0",
+  "description": "Tanglish Memes CTF",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
