@@ -118,12 +118,12 @@ class CTFHandler(http.server.SimpleHTTPRequestHandler):
         super().do_GET()
 
 if __name__ == "__main__":
-    # Ensure we are in the directory containing this script so 'public' is found
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
-    
+ 
     socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer(("", PORT), CTFHandler) as httpd:
-        print(f"Serving at http://localhost:{PORT}")
+ 
+    with socketserver.TCPServer(("0.0.0.0", PORT), CTFHandler) as httpd:
+        print(f"Serving at http://0.0.0.0:{PORT}")
         print("Press Ctrl+C to stop")
         try:
             httpd.serve_forever()
